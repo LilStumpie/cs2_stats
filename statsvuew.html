@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>personal stats</title>
+        <link rel="stylesheet" href="css/statsvuew.css">
+    </head>
+    <body>
+        <header>
+            <div class="navigation">
+                <div id="to_main">
+                    <a href="index.html" style="text-decoration: none; ">CS2 Stats hub</a>
+                </div>
+                <div id="to_other_pages">
+                    <a href="statsvuew.html" style="text-decoration: none; color: #FF6B00; border-bottom: #FF6B00 1px solid">статистика</a>
+                    <a href="" style="text-decoration: none;">о нас</a>
+                    <a href="" style="text-decoration: none;">лидерборд</a>
+                    <a href="subscribe.html" style="text-decoration: none;">тарифы</a>
+                </div>
+            </div>
+            
+
+        </header>
+        <main>
+            <h1 id="entid">Вставьте ссылку на свой профиль steam или faceit</h1>
+            <div class="inp">
+                <input placeholder="введите свой Steam ID/Faceit ID">
+                <button>посмотреть статистику</button>
+            </div>
+            <div>
+                <h1>Личная статистика</h1>
+                <div class="stats_dashboard">
+                    
+                    <div class="personal_card">
+                        <div class="card_avatar">
+                        </div>
+                        <div class="labels">
+                            <div class="fst_label">
+                                <p>уровень мастерства</p>
+                                <p>1111</p>
+                            </div>
+                            <div class="fst_label">
+                                <p>часов в игре</p>
+                                <p>296</p>
+                            </div>
+                            <div class="nickname">
+                                <p>Петя Кок</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kd">
+                        <div class="current_stats">    
+                            <p>K/D</p>
+                            <p style="font-size: 96px; color: red;">0.43</p>
+                            <p>текущий показатель</p>
+                        </div>
+                        <div class="ex_stats">
+                            <p style="font-size: 40px; color: red;">0.54</p>
+                            <p style="font-size: 13px;">показатель в прошлом месяце</p>
+                        </div>
+                    </div>
+                    <div class="kd">
+                        <div class="current_stats">    
+                            <p>HS</p>
+                            <p style="font-size: 96px; color: red;">4%</p>
+                            <p>текущий показатель</p>
+                        </div>
+                        <div class="ex_stats">
+                            <p style="font-size: 40px; color: red;">12%</p>
+                            <p style="font-size: 13px;">показатель в прошлом месяце</p>
+                        </div>
+                    </div>
+                    <div class="kd">
+                        <div class="current_stats">    
+                            <p>ADR</p>
+                            <p style="font-size: 96px; color: red;">2</p>
+                            <p>текущий показатель</p>
+                        </div>
+                        <div class="ex_stats">
+                            <p style="font-size: 40px; color: red;">43</p>
+                            <p style="font-size: 13px;">показатель в прошлом месяце</p>
+                        </div>
+                    </div>
+                    <div class="kd">
+                        <div class="current_stats">    
+                            <p>уровень мастерства</p>
+                            <p style="font-size: 96px; color: red;">1111</p>
+                            <p>текущий показатель</p>
+                        </div>
+                        <div class="ex_stats">
+                            <p style="font-size: 40px; color: rgb(30, 255, 0);">1345</p>
+                            <p style="font-size: 13px;">показатель в прошлом месяце</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tf">
+                        <p style="font-family: 'HandelGothic'; font-size: 30px; margin-left: 24px;">Trust Factor</p>
+                        <p style="margin-right: 24px; width: 200px; text-align: center">доступно только подписчикам</p>
+                    </div>
+                    <button onclick="window.location.href='subscribe.html'">купить подписку</button>
+                </div>
+
+                
+            </div>
+            <div class="leaderboard">
+                <h1 style="margin-bottom: 48px; margin-top: 240px;">Таблица лидеров</h1>
+                <div class="filters">
+                    <div>Позиция</div>
+                    <div>Игрок</div>
+                    <div>
+                        <button>K/D</button>
+                        <img src="img/filter_ico.svg">
+                    </div>
+                    <div>HS</div>
+                    <div>ADR</div>
+                    <div>
+                        <button>Уровень мастерства</button>
+                        <img src="img/filter_ico.svg" alt="filter_ico">
+                    </div>
+                </div>
+                <div class="l_player">
+                    <div>32093</div>
+                    <div class="ava">
+                        <div id="hz"></div>
+                        <p>Петя Кок</p>
+                    </div>
+                    <div>0.2</div>
+                    <div>5%</div>
+                    <div>22</div>
+                    <div>1111</div>
+                </div>
+                <div class="l_player">
+                    <div>1</div>
+                    <div class="ava">
+                        <div id="fst"></div>
+                        <p>Bezdarb</p>
+                    </div>
+                    <div>2.5</div>
+                    <div>60%</div>
+                    <div>150</div>
+                    <div>5032</div>
+                </div>
+                <div class="l_player">
+                    <div>2</div>
+                    <div class="ava">
+                        <div id="scnd"></div>
+                        <p>Donk</p>
+                    </div>
+                    <div>1.9</div>
+                    <div>50%</div>
+                    <div>120</div>
+                    <div>4323</div>
+                </div>
+                <div class="l_player">
+                    <div>3</div>
+                    <div class="ava">
+                        <div id="thrd"></div>
+                        <p>Sin_Miraga</p>
+                    </div>
+                    <div>1.4</div>
+                    <div>30%</div>
+                    <div>110</div>
+                    <div>4001</div>
+                </div>
+            </div>
+            
+        </main>
+        <footer>
+            <div class="footer_cont">
+                <div>
+                    <p style="color: #868686;">CS2 Stats hub</p>
+                    <p style="color: #434343">ИНН 00000000000</p>
+                    <p style="color: #434343">ОГРН 0000000000000</p>
+                </div>
+                <div class="middle_links">
+                    <a style="color: #868686;">статистика</a>
+                    <a style="color: #868686;">лидерборд</a>
+                    <a style="color: #868686;">подписка</a>
+                </div>
+                <div class="right_links">
+                    <a style="color: #868686;">политика конфиденциальности</a>
+                    <a style="color: #868686;">лицензионное соглашение</a>
+                    <a style="color: #868686;">правила проекта</a>
+                </div>
+            </div>
+            <p class="subscribe" style="color: #868686;">designed by Иван Бурчевский</p>
+
+        </footer>
+    <script src="script/dashboardflow.js"></script>
+    </body>
+</html>
